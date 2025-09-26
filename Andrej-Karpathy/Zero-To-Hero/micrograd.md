@@ -1,0 +1,4 @@
+# Micrograd
+Following Andrej Karpathy
+
+
